@@ -89,12 +89,12 @@ See [`examples/python-quickstart.py`](examples/python-quickstart.py) and [`examp
 
 ---
 
-## E-Commerce Store Plugins (In Progress)
+## E-Commerce Store Plugins (Live & Ready)
 
-Official plugins for popular online store platforms are currently under active development:
+Official integrations for popular online store platforms:
 
-- **[WooCommerce Plugin (`woocommerce/`)](woocommerce/README.md)** — *In Progress* (WordPress / WooCommerce shipping rates, auto-dispatch on order confirmation, live tracking sync)
-- **[Shopify App (`shopify/`)](shopify/README.md)** — *In Progress* (Shopify OAuth app, `orders/create` webhook fulfillment, live Bahrain & GCC shipping rates)
+- **[WooCommerce Plugin (`woocommerce/`)](woocommerce/README.md)** — ✅ **Released (v1.0.0)** ([Download `.zip`](https://deliveryzone.bh/static/downloads/deliveryzone-woocommerce.zip) · [Docs](https://deliveryzone.bh/api/v1/documentation#woocommerce-addon)) — Live Bahrain & GCC rates, HPOS compatible, auto-dispatch & tracking metabox
+- **[Shopify App (`shopify/`)](shopify/README.md)** — ✅ **Production Ready** ([Docs](https://deliveryzone.bh/api/v1/documentation#shopify-addon)) — Embedded OAuth app, `CarrierService` live Bahrain & GCC checkout rates, auto-dispatch & Fulfillment tracking sync
 
 ---
 
